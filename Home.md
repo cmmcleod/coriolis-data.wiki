@@ -39,4 +39,4 @@ Every ship has it's own file as can be seen [here](https://github.com/cmmcleod/c
 
 ##Components
 
-Components have been group into the following categories: common, hardpoints, and internal. Bulkheads are are treated separately since each ship has it's own set of bulkheads. These files can be found [here](https://github.com/cmmcleod/coriolis/tree/master/components).
+Components have been group into the following categories: common, hardpoints, and internal. Bulkheads are are treated separately since each ship has it's own set of bulkheads. These files can be found [here](https://github.com/cmmcleod/coriolis-data/tree/master/components).
