@@ -9,14 +9,14 @@ An update-to-date version of the database is always published here: [coriolis.io
 
 ## Ships
 
-Every ship has it's own file as can be seen [here](https://github.com/cmmcleod/coriolis/tree/master/data/ships).
+Every ship has it's own file as can be seen [here](https://github.com/cmmcleod/coriolis-data/tree/master/ships).
 
 ```
 {
   "anaconda": {  // Unique Ship Key / ID
     "properties": { ... }, // Set of standard properties
     "slots": {
-      "common": [
+      "standard": [
         // Class size for each of the standard/common slots in the following order
         // Power Plant, Thrusters, FSD, Lie Support, Power Distributor, Sensors, Fuel Tank
       ],
@@ -29,7 +29,7 @@ Every ship has it's own file as can be seen [here](https://github.com/cmmcleod/c
     },
     // 'Factory' default components
     "defaults": {  // Arrays of component IDs used in the slot, 0 = Empty slot
-      "common": [ ... ],
+      "standard": [ ... ],
       "hardpoints": [ ... ],
       "internal": [ ... ]
     }
@@ -39,4 +39,4 @@ Every ship has it's own file as can be seen [here](https://github.com/cmmcleod/c
 
 ##Components
 
-Components have been group into the following categories: common, hardpoints, and internal. Bulkheads are are treated separately since each ship has it's own set of bulkheads. These files can be found [here](https://github.com/cmmcleod/coriolis/tree/master/data/components).
+Components have been group into the following categories: common, hardpoints, and internal. Bulkheads are are treated separately since each ship has it's own set of bulkheads. These files can be found [here](https://github.com/cmmcleod/coriolis/tree/master/components).
