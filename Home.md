@@ -1,8 +1,8 @@
 The 'Database' is a set of flat JSON files that are combined to create a Javascript object literal that can be included in the main app javascript.
 
-```var DB = {
+```modules.exports = {
   ships: { ... },
-  components: { ... }
+  modules: { ... }
 };```
 
 An update-to-date version of the database is always published here: [coriolis.io/db.json](http://coriolis.io/db.json)
