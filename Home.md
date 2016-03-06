@@ -32,7 +32,8 @@ Every ship has it's own file as can be seen [here](https://github.com/cmmcleod/c
       "standard": [ ... ],
       "hardpoints": [ ... ],
       "internal": [ ... ]
-    }
+    },
+    "bulkheads: [ ... ]
   }
 }
 ```
