@@ -5,7 +5,7 @@ The 'Database' is a set of flat JSON files that are combined to create a Javascr
   modules: { ... }
 };```
 
-An update-to-date version of the database is always published here: [dist/index.json]((https://github.com/cmmcleod/coriolis-data/tree/master/dist/index.json)
+An update-to-date version of the database is always published here: [dist/index.json](https://github.com/cmmcleod/coriolis-data/tree/master/dist/index.json)
 
 ## Ships
 
