@@ -3,7 +3,8 @@ The 'Database' is a set of flat JSON files that are combined to create a Javascr
 ```modules.exports = {
   ships: { ... },
   modules: { ... }
-};```
+};
+```
 
 An update-to-date version of the database is always published here: [dist/index.json](https://github.com/cmmcleod/coriolis-data/tree/master/dist/index.json)
 
@@ -38,6 +39,6 @@ Every ship has it's own file as can be seen [here](https://github.com/cmmcleod/c
 }
 ```
 
-##Modules
+## Modules
 
 Modules have been group into the following categories: standard, hardpoints, and internal. Bulkheads are are treated separately since each ship has it's own set of bulkheads. Each Ship JSON file also contains it's bulkheads.
