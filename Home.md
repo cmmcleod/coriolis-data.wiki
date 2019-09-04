@@ -41,4 +41,4 @@ Every ship has it's own file as can be seen [here](https://github.com/cmmcleod/c
 
 ## Modules
 
-Modules have been group into the following categories: standard, hardpoints, and internal. Bulkheads are are treated separately since each ship has it's own set of bulkheads. Each Ship JSON file also contains it's bulkheads.
+Modules have been grouped into the following categories: standard, hardpoints, and internal. Bulkheads are are treated separately since each ship has it's own set of bulkheads. Each Ship JSON file also contains it's bulkheads.
